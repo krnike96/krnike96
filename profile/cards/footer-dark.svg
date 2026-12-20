@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="104" viewBox="0 0 1280 104" role="img" aria-label="git push origin main — Everything up-to-date">
+  <title>git push origin main — Everything up-to-date</title>
+  <style>
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2');}
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .card-bg { fill: #120D0A; stroke: #302119; stroke-width: 1.5; }
+    .title { font-weight: 700; font-size: 16px; fill: #FBF6F2; }
+    .cmd { font-weight: 400; font-size: 13px; fill: #A8958A; }
+    .txt { font-weight: 400; font-size: 14px; fill: #FBF6F2; }
+    .txt-bold { font-weight: 700; font-size: 14px; fill: #FBF6F2; }
+    .muted { font-weight: 400; font-size: 12px; fill: #A8958A; }
+    .accent { fill: #FF7A2E; }
+    .accent-txt { fill: #FF9352; }
+    .badge-bg { fill: #1B1410; stroke: #302119; stroke-width: 1; }
+    .badge-txt { font-size: 11px; fill: #A8958A; font-weight: 500; }
+    
+    .prompt { font-size: 14px; font-weight: 700; fill: #FF9352; }
+    .cmd-main { font-size: 14px; font-weight: 700; fill: #FBF6F2; }
+    .done { font-size: 14px; font-weight: 700; fill: #FF9352; }
+    @keyframes donePop {
+      0%, 34% { opacity: 0; transform: translateX(8px); }
+      40%, 89% { opacity: 1; transform: translateX(0); }
+      95%, 100% { opacity: 0; transform: translateX(8px); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      
+      @keyframes fp_0 {
+        0%, 4% { opacity: 0; transform: scale(0.4); }
+        6%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f0 { animation: fp_0 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_1 {
+        0%, 4.61% { opacity: 0; transform: scale(0.4); }
+        6.61%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f1 { animation: fp_1 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_2 {
+        0%, 5.22% { opacity: 0; transform: scale(0.4); }
+        7.22%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f2 { animation: fp_2 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_3 {
+        0%, 5.83% { opacity: 0; transform: scale(0.4); }
+        7.83%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f3 { animation: fp_3 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_4 {
+        0%, 6.43% { opacity: 0; transform: scale(0.4); }
+        8.43%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f4 { animation: fp_4 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_5 {
+        0%, 7.04% { opacity: 0; transform: scale(0.4); }
+        9.04%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f5 { animation: fp_5 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_6 {
+        0%, 7.65% { opacity: 0; transform: scale(0.4); }
+        9.65%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f6 { animation: fp_6 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_7 {
+        0%, 8.26% { opacity: 0; transform: scale(0.4); }
+        10.26%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f7 { animation: fp_7 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_8 {
+        0%, 8.87% { opacity: 0; transform: scale(0.4); }
+        10.87%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f8 { animation: fp_8 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_9 {
+        0%, 9.48% { opacity: 0; transform: scale(0.4); }
+        11.48%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f9 { animation: fp_9 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_10 {
+        0%, 10.09% { opacity: 0; transform: scale(0.4); }
+        12.09%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f10 { animation: fp_10 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_11 {
+        0%, 10.7% { opacity: 0; transform: scale(0.4); }
+        12.7%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f11 { animation: fp_11 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_12 {
+        0%, 11.3% { opacity: 0; transform: scale(0.4); }
+        13.3%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f12 { animation: fp_12 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_13 {
+        0%, 11.91% { opacity: 0; transform: scale(0.4); }
+        13.91%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f13 { animation: fp_13 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_14 {
+        0%, 12.52% { opacity: 0; transform: scale(0.4); }
+        14.52%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f14 { animation: fp_14 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_15 {
+        0%, 13.13% { opacity: 0; transform: scale(0.4); }
+        15.13%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f15 { animation: fp_15 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_16 {
+        0%, 13.74% { opacity: 0; transform: scale(0.4); }
+        15.74%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f16 { animation: fp_16 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_17 {
+        0%, 14.35% { opacity: 0; transform: scale(0.4); }
+        16.35%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f17 { animation: fp_17 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_18 {
+        0%, 14.96% { opacity: 0; transform: scale(0.4); }
+        16.96%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f18 { animation: fp_18 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_19 {
+        0%, 15.57% { opacity: 0; transform: scale(0.4); }
+        17.57%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f19 { animation: fp_19 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_20 {
+        0%, 16.17% { opacity: 0; transform: scale(0.4); }
+        18.17%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f20 { animation: fp_20 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_21 {
+        0%, 16.78% { opacity: 0; transform: scale(0.4); }
+        18.78%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f21 { animation: fp_21 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_22 {
+        0%, 17.39% { opacity: 0; transform: scale(0.4); }
+        19.39%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f22 { animation: fp_22 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_23 {
+        0%, 18% { opacity: 0; transform: scale(0.4); }
+        20%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f23 { animation: fp_23 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_24 {
+        0%, 18.61% { opacity: 0; transform: scale(0.4); }
+        20.61%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f24 { animation: fp_24 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_25 {
+        0%, 19.22% { opacity: 0; transform: scale(0.4); }
+        21.22%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f25 { animation: fp_25 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_26 {
+        0%, 19.83% { opacity: 0; transform: scale(0.4); }
+        21.83%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f26 { animation: fp_26 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_27 {
+        0%, 20.43% { opacity: 0; transform: scale(0.4); }
+        22.43%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f27 { animation: fp_27 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_28 {
+        0%, 21.04% { opacity: 0; transform: scale(0.4); }
+        23.04%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f28 { animation: fp_28 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_29 {
+        0%, 21.65% { opacity: 0; transform: scale(0.4); }
+        23.65%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f29 { animation: fp_29 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_30 {
+        0%, 22.26% { opacity: 0; transform: scale(0.4); }
+        24.26%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f30 { animation: fp_30 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_31 {
+        0%, 22.87% { opacity: 0; transform: scale(0.4); }
+        24.87%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f31 { animation: fp_31 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_32 {
+        0%, 23.48% { opacity: 0; transform: scale(0.4); }
+        25.48%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f32 { animation: fp_32 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_33 {
+        0%, 24.09% { opacity: 0; transform: scale(0.4); }
+        26.09%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f33 { animation: fp_33 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_34 {
+        0%, 24.7% { opacity: 0; transform: scale(0.4); }
+        26.7%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f34 { animation: fp_34 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_35 {
+        0%, 25.3% { opacity: 0; transform: scale(0.4); }
+        27.3%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f35 { animation: fp_35 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_36 {
+        0%, 25.91% { opacity: 0; transform: scale(0.4); }
+        27.91%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f36 { animation: fp_36 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_37 {
+        0%, 26.52% { opacity: 0; transform: scale(0.4); }
+        28.52%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f37 { animation: fp_37 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_38 {
+        0%, 27.13% { opacity: 0; transform: scale(0.4); }
+        29.13%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f38 { animation: fp_38 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_39 {
+        0%, 27.74% { opacity: 0; transform: scale(0.4); }
+        29.74%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f39 { animation: fp_39 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_40 {
+        0%, 28.35% { opacity: 0; transform: scale(0.4); }
+        30.35%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f40 { animation: fp_40 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_41 {
+        0%, 28.96% { opacity: 0; transform: scale(0.4); }
+        30.96%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f41 { animation: fp_41 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_42 {
+        0%, 29.57% { opacity: 0; transform: scale(0.4); }
+        31.57%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f42 { animation: fp_42 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_43 {
+        0%, 30.17% { opacity: 0; transform: scale(0.4); }
+        32.17%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f43 { animation: fp_43 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_44 {
+        0%, 30.78% { opacity: 0; transform: scale(0.4); }
+        32.78%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f44 { animation: fp_44 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+
+      @keyframes fp_45 {
+        0%, 31.39% { opacity: 0; transform: scale(0.4); }
+        33.39%, 89% { opacity: 1; transform: scale(1); }
+        95%, 100% { opacity: 0; transform: scale(0.4); }
+      }
+      .f45 { animation: fp_45 12s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    
+      .done-msg { animation: donePop 12s ease-out infinite; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .anim-reset {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+  <rect class="card-bg" x="1" y="1" width="1278" height="102" rx="12"/>
+  
+    <text class="mono prompt" x="38" y="38">$</text>
+    <text class="mono cmd-main" x="56" y="38">git push origin main</text>
+    <g><rect x="38" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f0 anim-reset" x="38" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="59" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f1 anim-reset" x="59" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="80" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f2 anim-reset" x="80" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="101" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f3 anim-reset" x="101" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="122" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f4 anim-reset" x="122" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="143" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f5 anim-reset" x="143" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="164" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f6 anim-reset" x="164" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="185" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f7 anim-reset" x="185" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="206" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f8 anim-reset" x="206" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="227" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f9 anim-reset" x="227" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="248" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f10 anim-reset" x="248" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="269" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f11 anim-reset" x="269" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="290" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f12 anim-reset" x="290" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="311" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f13 anim-reset" x="311" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="332" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f14 anim-reset" x="332" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="353" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f15 anim-reset" x="353" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="374" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f16 anim-reset" x="374" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="395" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f17 anim-reset" x="395" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="416" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f18 anim-reset" x="416" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="437" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f19 anim-reset" x="437" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="458" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f20 anim-reset" x="458" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="479" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f21 anim-reset" x="479" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="500" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f22 anim-reset" x="500" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="521" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f23 anim-reset" x="521" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="542" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f24 anim-reset" x="542" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="563" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f25 anim-reset" x="563" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="584" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f26 anim-reset" x="584" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="605" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f27 anim-reset" x="605" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="626" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f28 anim-reset" x="626" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="647" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f29 anim-reset" x="647" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="668" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f30 anim-reset" x="668" y="58" width="16" height="16" rx="3.2" fill="#A83E0A"/><rect x="689" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f31 anim-reset" x="689" y="58" width="16" height="16" rx="3.2" fill="#FF6A13"/><rect x="710" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f32 anim-reset" x="710" y="58" width="16" height="16" rx="3.2" fill="#FF6A13"/><rect x="731" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f33 anim-reset" x="731" y="58" width="16" height="16" rx="3.2" fill="#FF6A13"/><rect x="752" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f34 anim-reset" x="752" y="58" width="16" height="16" rx="3.2" fill="#FF6A13"/><rect x="773" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f35 anim-reset" x="773" y="58" width="16" height="16" rx="3.2" fill="#FF6A13"/><rect x="794" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f36 anim-reset" x="794" y="58" width="16" height="16" rx="3.2" fill="#FF6A13"/><rect x="815" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f37 anim-reset" x="815" y="58" width="16" height="16" rx="3.2" fill="#FF6A13"/><rect x="836" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f38 anim-reset" x="836" y="58" width="16" height="16" rx="3.2" fill="#FF6A13"/><rect x="857" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f39 anim-reset" x="857" y="58" width="16" height="16" rx="3.2" fill="#FF6A13"/><rect x="878" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f40 anim-reset" x="878" y="58" width="16" height="16" rx="3.2" fill="#FF6A13"/><rect x="899" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f41 anim-reset" x="899" y="58" width="16" height="16" rx="3.2" fill="#FF9352"/><rect x="920" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f42 anim-reset" x="920" y="58" width="16" height="16" rx="3.2" fill="#FF9352"/><rect x="941" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f43 anim-reset" x="941" y="58" width="16" height="16" rx="3.2" fill="#FF9352"/><rect x="962" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f44 anim-reset" x="962" y="58" width="16" height="16" rx="3.2" fill="#FF9352"/><rect x="983" y="58" width="16" height="16" rx="3.2" fill="#211813"/><rect class="fp f45 anim-reset" x="983" y="58" width="16" height="16" rx="3.2" fill="#FF9352"/></g>
+    <g class="done-msg anim-reset">
+      <rect x="1042" y="59" width="12" height="12" rx="3" fill="#FF7A2E"/>
+      <text class="mono done" x="1242" y="71" text-anchor="end">Everything up-to-date</text>
+    </g>
+  
+</svg>

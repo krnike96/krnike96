@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="305" height="88" viewBox="0 0 305 88" role="img" aria-label="GitHub — @krnike96">
+  <title>GitHub — @krnike96</title>
+  <style>
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAWQABAAAAAACvwAAAUzAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVF4AgQwRCAqJJIdbCyYAATYCJANIBCAFhD4HIAwHG/MIo6KCUk/2Vwe2IWod2otQEhnE0OKgMRBinRZXkKfDGXSElhhWr6kXy3J5F+P657tj8bML/vvWeu+r7qXqEJIEUogK2CVyNuGPES4umuF4INCEM2RnzUmMvFDgTXK3v+HGG+GloiM7q/z+q6seKlndIwxvFQahZxxe4FB62i3jRFoGKyFy7fc/wHvZSPifw6b3bw2BvUDu6IyP1h7NTUVRL4J4b9oW947iQHpxAjXoLliTvgYQAU0AACMiDBEpIEqUEBWaIAQ4XYyrmTrd4gbNRIAcgABnDEzty+XTx1VyoBPQgnnmadD6w8xH2Eubt0UyoBmQAxGAsqMoAKgWbYkOjYpYjS0BMOdwrUIcCMCgQqUujp29AHCVHqr19/8Osj9PQ3qAmsMvBdbPPoIeGhCijAFt1AF91O5Yl6zUABsel6lpjuhnUCMBYWoBAAQEwBR1COwiYPs9tAqg64AbVyDs0Ph+9ewE6KRbHU4PcioIg7AYXloOXolqLu6V9YjKb+gkPN0tN1x1zRUXXUhUMkK5mkNs5Xv6QGu0HaB3BTpAG8BJGJZLJQVRDYMPoT5N2jfr5N60XbvWrdo1addkZLMma2vygUJVD1Nt3Mer6TVgWaRaSa5Exr1USJZCih7c8l010PFCYkFarsLUIWNRYoREYMCIVZwmkBp1u6d7LP+QbZqUkoaaWgJ3/+LELPUt37gh2TAP1S+K4Qa9IISjU61pTYqQNAm3rCbWFq4kun5yIIbWGzZ6eWLa3uMmkCGq0dN9ay5vdxv/Yn7cOGLJcn8RDfWaywdnGxik9WqHTr0IzKI3bwLStu6PGV5jkPmmmqHqTI51MhvuoAULiaQB1IRJ/dO1MCwolvhRFkIwjQZDITOE4dZ2CA6xZ+l/9xFJ4Gkc8H9klb+UbLGz45cDmFsIpwHu7+X3x92sOdzfD9FG3BXJBm8FEomCVYXiyHmEU6VASOg8NB6soSGJNADfeKX+yY5uqn6E25JFJxA66W6UbSYqjiVsAQX99DqURCcagId+f/IuXb/TaBD8yF5I3fiZeN3wboq/sZv+z7fI8n3zqJUiXVyMKbFJzT+5EsGRAMgvMvzAOLLHwlq24xn/DDuCQoRahZBIACT1NjOJX6GvXGGvfKY/47D2PA1Wg8UCF2ADEEwolAgBpW/IlQtgnUqqVTylmOS/v1yMfjCL19CJFe22QhCjKBUfV1N2xOq2UlY3EoXAuw94DTMpTupVyYSaxEBO6tdt9wNfk3jmOUIRJxk3i5zYT7otWbU6a3kYbTc+t3hdiBI2y35L9x+iwutLO8MtZINqwWpYkrORctIdTZX8lPlP/cCBnDQvSK8sHxbsFxwGa39m7sQkPTNDT044QW0/GoEiLWc9sgCwELDBoaV8jAAbF09OvpINdk351hzCJ8DTO0cuW/d/cuvzL1W+Zkx4A4oYAIL/0WtLXvD/pzahhqrWKhnYGBjwg0+VxxW8g7xLAeoiHAA/aQPgPQJaOUWZkxRZPCxgQKKGgGIFuMjPlSm6+Mw0mnGDGZjiNDMyRJxZoBMLo8ggs0KCJrRzRBLGldmcJvggt6AVmCcvi5NjVMHJ4EVsi+ElJFWYxFRgSji8nDKrvJy8DbSYhKoMTsmWmJIy/u2rpoltEhMRoXumQxXT8xG2loYJRsN84W75DOfi8goOKKmoF9UhbGPT3CeIrUDkvRxK8lJiIqh7oaoqkvJKQI5lkmdVFJSpCQgk8K9Dq8I2Rcy+moDBWgXqFlbUUWmWjxhA9J9VvvdorAcAAAA=) format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAWMABAAAAAACtAAAAUvAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVEwAgQwRCAqJJIdLCyYAATYCJANIBCAFhCYHIAwHG7kIo6KU0W2S/eUBT8Zr9AxxAYIyMFUvqjaqqGFf6a72Dxi2TIlyVO+A5VLPas0xjTFwK4L4/f43e+79JpqApJpMq3qEaiFDIiTREjThUUTekF41Z3VGvD5mQeU22XU+e/zcQ6qEyhVYdFAHlt++VZveQd8FXEpT6a5UmYnQQJqKco/9NzrSNY+xcyZBkv+wADq3zCgt2B3gugX08PwvLPufNVfvTyykVbfXt7aWl8Qt3d1UEG3eSIVQ8EQzqUTRvlB4ZBa3IW67GMSXwjsUqAQkuZCEXJFQokQoUykEynXqVLJ4qd4OquVQAALlZlhUenN+774IlwWNiHVrdL1qNcxSjMNi38FYGlQjLMgBlHqLJYBA87Qp3em1pbNpE2DVybEDGvOBRJnCMJy5ciEALulVzP7+f0hy55jsVXLxOUnD6RF6VQihVEKjgQw+6eROmivB7mORdEmN0KhcJqSo5eFNOVac7iALnt7DycjQ8ZZFFiyhU4B2Ty1TrpeA2Dy1KAojJYtVLOBcX4Vw/2HhA2ppu4kyQqFQC1GgBqPe7wwCGoA4BMRDtAIagSVJAlsxglFCejUkyjrJOkUfyNvthvrmyna2LrKXnZ/6Df90/ZXy5sGmJFN0XxVKMfgwpEefAXx40AN1CUFIKTnaoGDCoI5siAgrQYpmZEJr4A74wfNB6coSRrjmHoW0aY2573AiyAlPNPMJvizWE9I5DvislNtRGnWSAs8o5bX1U3bL4IUcJqdn+6S7dVcY0wHzUzsePbCQ081n+xbwxHG5d3V7uCt8UHvCGAOTYFCTg5a0s4ZZXVdy20h5unX+3FFujRjfayOaU+GcIWJQjZLGReHFWVIUonGlagkXh8hNnMKwIjaHrWBYAtNuTf9/fBGHnRFg+MIPvRni2zMW3iwAb43cpCefdDLra+xi2c7Rkx9Wt9hihciZcHSNzRTswg/iLhhyYwcxN5gUZYIQhRcOLhimIaNULC1ebMw2IlkXjstSGw3KdXubvFvsFwh4cce3Enr2BXmz0PPwDgvMX/jDrj0fD79rbg2O7fnu+gEMw+tMf6fcqFNYwikfw/tRAppW4W4QHF5mekye8icYPVQmMrqrh2BgREO4AW1yuwzNZwpnLm1eelt424xjZwtgQpgVjnLyDkIEQ2rCwTupNQ5MiCYrk2U1eH/h6932oY822yzZMy51CKEYqZIxaYmWEZJKsdSnCYU0qTgObj1gSJwXUsvojESjy8hkGS3Wx/67265cAfmFWO8WyO97dyhUO7w2L7mDV7jNrGwmrb4Xcnb/Hb2CzMltBtYgt80hl8fedjeRtVMDJDmMOPx0yBaIUh5lKEX5zMFf0IHx9v7+9vEjUy0mzgxf6+u7Nty2S8Mq8XbX1c+nVsBqIE1n9f1dSpBm5Vsn37WEmmZ/q86yl/D4/mUZxz26+/nX7EKPtzV7rT97IdB+obTphva/ZWWdgdanTbw1qMkGUOrq/eYzCMIE6PxCE8Bf6gM8Eqh3QqkrinlcLJNQ4axM5GW448XMC53e8JJSd3iZWfbycsPCvCLtlNxig/plgkrNvGKl7vBqVCp/fbVqsUZORkSWBicijRHjQmEk0DhaFM4iVgQjawuDnKycKYty0uKcKOwpgzGrXqhpKASCGez1Kb1LofstpbVIytHPXjv9xaScvDXsWyySeeE63cu+A2odEqbNWB9PosRwD1tQxKHlsCDvKM00J7+aloBAEpjb2RVFTYvJyYA4bBR6Y3VMmcK4QlBA6LwRhc8vAAAAAA==) format('woff2');}
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .card-bg { fill: #120D0A; stroke: #302119; stroke-width: 1.5; }
+    .title { font-weight: 700; font-size: 16px; fill: #FBF6F2; }
+    .cmd { font-weight: 400; font-size: 13px; fill: #A8958A; }
+    .txt { font-weight: 400; font-size: 14px; fill: #FBF6F2; }
+    .txt-bold { font-weight: 700; font-size: 14px; fill: #FBF6F2; }
+    .muted { font-weight: 400; font-size: 12px; fill: #A8958A; }
+    .accent { fill: #FF7A2E; }
+    .accent-txt { fill: #FF9352; }
+    .badge-bg { fill: #1B1410; stroke: #302119; stroke-width: 1; }
+    .badge-txt { font-size: 11px; fill: #A8958A; font-weight: 500; }
+    
+    .lbl { font-size: 16px; font-weight: 700; fill: #FBF6F2; }
+    .hdl { font-size: 11.5px; fill: #A8958A; }
+    .arr { font-size: 15px; fill: #FF9352; font-weight: 700; }
+    @keyframes lkIn {
+      0%, 4% { opacity: 0; transform: translateY(6px); }
+      10%, 89% { opacity: 1; transform: translateY(0); }
+      95%, 100% { opacity: 0; transform: translateY(6px); }
+    }
+    @keyframes lkBar {
+      0%, 4% { opacity: 0.2; transform: scaleX(0); }
+      11%, 89% { opacity: 1; transform: scaleX(1); }
+      95%, 100% { opacity: 0.2; transform: scaleX(0); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .lk-body { animation: lkIn 12s ease-out infinite; }
+      .lk-bar { animation: lkBar 12s ease-out infinite; transform-box: fill-box; transform-origin: left center; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .anim-reset {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+  <rect class="card-bg" x="1" y="1" width="303" height="86" rx="12"/>
+  
+    <rect class="lk-bar anim-reset" x="16" y="1" width="273" height="3" rx="1.5" fill="#FF7A2E"/>
+    <g class="lk-body anim-reset">
+      <rect x="20" y="20" width="48" height="48" rx="10" fill="#1B1410" stroke="#302119" stroke-width="1"/>
+      <g transform="translate(31 31) scale(1.08)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#FBF6F2"/></g>
+      <text class="mono lbl" x="82" y="42">GitHub</text>
+      <text class="mono hdl" x="82" y="61">@krnike96</text>
+      <text class="mono arr" x="283" y="42" text-anchor="end">↗</text>
+    </g>
+  
+</svg>
