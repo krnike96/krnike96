@@ -86,10 +86,10 @@
   ],
   "links": [
     {
-      "label": "GitHub",
-      "handle": "@krnike96",
-      "url": "https://github.com/krnike96",
-      "icon": "siGithub"
+      "label": "Codeforces",
+      "handle": "ni.ket97",
+      "url": "https://codeforces.com/profile/ni.ket97",
+      "icon": "siCodeforces"
     },
     {
       "label": "LinkedIn",
