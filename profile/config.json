@@ -1,0 +1,141 @@
+{
+  "username": "krnike96",
+  "displayName": "NIKET",
+  "fullName": "Niket Kumar",
+  "role": "Backend-focused CS undergrad building scalable APIs & AI/ML systems",
+  "location": "Coimbatore, Tamil Nadu",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "built Brand AI-Readiness Audit, a 5-skill AI agent marketplace",
+      "date": "Sep 2026",
+      "head": true
+    },
+    {
+      "message": "shipped JobBoard API with 23 Spring Boot endpoints and JWT auth",
+      "date": "Jun 2026"
+    },
+    {
+      "message": "interned at Algo Tutor, built BookBazaar end to end",
+      "date": "May 2026"
+    },
+    {
+      "message": "1st Runner Up at Thrust Tech Expo, IIT Hyderabad",
+      "date": "2026"
+    },
+    {
+      "message": "leading student competition team Team Debuggers",
+      "date": "Jan 2026"
+    },
+    {
+      "message": "init: B.E. CSE at Sri Eshwar College of Engineering",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "java" },
+    { "name": "C++", "icon": "siCplusplus" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "Spring Boot", "icon": "siSpringboot" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "MySQL", "icon": "siMysql" },
+    { "name": "MongoDB", "icon": "siMongodb" },
+    { "name": "GraphQL", "icon": "siGraphql" },
+    { "name": "Prisma", "icon": "siPrisma" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "AWS", "icon": "aws" }
+  ],
+  "projects": [
+    {
+      "name": "BookBazaar",
+      "url": "https://github.com/krnike96/bookbazaar",
+      "description": "Headless e-commerce platform with Next.js, GraphQL, Prisma, PostgreSQL, and Razorpay.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["Next.js", "GraphQL", "PostgreSQL"]
+    },
+    {
+      "name": "Brand AI-Readiness Audit",
+      "url": "https://github.com/krnike96/brand-ai-readiness-audit",
+      "description": "Five-skill AI agent marketplace auditing websites for AI discoverability and engagement.",
+      "language": "Python",
+      "languageColor": "#3776AB",
+      "tags": ["Python", "AI Agents", "Pydantic"]
+    },
+    {
+      "name": "JobBoard API",
+      "url": "https://github.com/krnike96/job-board",
+      "description": "Spring Boot REST API with 23 endpoints, JWT auth, and a state-machine job lifecycle.",
+      "language": "Java",
+      "languageColor": "#E76F00",
+      "tags": ["Spring Boot", "JWT", "REST API"]
+    },
+    {
+      "name": "RideAlert",
+      "url": "https://github.com/krnike96/ride-alert",
+      "description": "Real-time driver fatigue safety ecosystem with Android ML Kit, Socket.io, and React.",
+      "language": "Kotlin",
+      "languageColor": "#A97BFF",
+      "tags": ["ML Kit", "Socket.io", "React"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@krnike96",
+      "url": "https://github.com/krnike96",
+      "icon": "siGithub"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/ni-ket97",
+      "url": "https://www.linkedin.com/in/ni-ket97/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "LeetCode",
+      "handle": "@ni_ket97",
+      "url": "https://leetcode.com/u/ni_ket97/",
+      "icon": "siLeetcode"
+    },
+    {
+      "label": "Portfolio",
+      "handle": "niket-kumar.vercel.app",
+      "url": "https://niket-kumar.vercel.app",
+      "icon": "globe"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF6F2",
+      "surface": "#F3EAE3",
+      "border": "#E8D8CC",
+      "text": "#1C120D",
+      "muted": "#6E5B50",
+      "accent": "#FF6A13",
+      "accentText": "#C2410C",
+      "squares": ["#F0E4DC", "#FFD0B0", "#FF9A5C", "#FF6A13", "#C2410C"],
+      "avatarRamp": ["#F0E4DC", "#FFE3D0", "#FFC59E", "#FF9F63", "#FF6A13", "#E05206", "#A63408"],
+      "logoFg": "#1F2A33",
+      "logoFgSoft": "#35434F"
+    },
+    "dark": {
+      "card": "#120D0A",
+      "surface": "#1B1410",
+      "border": "#302119",
+      "text": "#FBF6F2",
+      "muted": "#A8958A",
+      "accent": "#FF7A2E",
+      "accentText": "#FF9352",
+      "squares": ["#211813", "#5C260B", "#A83E0A", "#FF6A13", "#FF9352"],
+      "avatarRamp": ["#211813", "#421C09", "#6B2B0C", "#A63F0B", "#D9540E", "#FF7A2E", "#FFA66B"],
+      "logoFg": "#E6E9EC",
+      "logoFgSoft": "#B5C0C8"
+    }
+  }
+}
