@@ -324,13 +324,13 @@ async function buildAvatarGrid(avatarPath) {
     for (let x = 0; x < 40; x++) {
       const p = pixels[y * 40 + x];
       const dist = colorDist(p, bg);
-      if (dist <= 24) {
+      if (dist <= (isLogo ? 32 : 24)) {
         row.push({ kind: 'bg', level: 0 });
         continue;
       }
       if (isLogo) {
         const sat = rgbSaturation(p);
-        if (sat > 0.35 && p[0] > p[2] + 40) {
+        if (sat > 0.18 && p[0] > p[2] + 18) {
           row.push({ kind: 'accent', level: 6, alpha: Math.min(1, dist / 90) });
         } else {
           // Crisp anti-aliased edge detection for logo lettering
@@ -770,12 +770,14 @@ async function renderAboutCard(config, palette) {
         ? `<circle cx="${branchX}" cy="${y - 4}" r="6" fill="${palette.card}" stroke="${palette.accent}" stroke-width="2.6"/>`
         : `<circle cx="${branchX}" cy="${y - 4}" r="4.8" fill="${palette.accent}"/>`;
 
-      const headPrefix = isHead ? `<tspan fill="${palette.accentText}" font-weight="700">(HEAD -&gt; main) </tspan>` : '';
+      const headPrefix = isHead
+        ? `<tspan fill="${palette.accentText}" font-weight="700">(HEAD -&gt; main)</tspan><tspan dx="8">${esc(c.message)}</tspan>`
+        : esc(c.message);
       return `
         <g class="row r${idx} anim-reset">
           ${node}
           <text class="mono hash" x="${branchX + 26}" y="${y}">${esc(hash)}</text>
-          <text class="mono msg" x="${branchX + 102}" y="${y}">${headPrefix}${esc(c.message)}</text>
+          <text class="mono msg" x="${branchX + 102}" y="${y}">${headPrefix}</text>
           <text class="mono muted" x="${W - 44}" y="${y}" text-anchor="end">${esc(c.date)}</text>
         </g>
       `;
@@ -1367,7 +1369,7 @@ async function renderLinkCard(link, index, palette, mode) {
   `;
 
   const body = `
-    <rect class="lk-bar anim-reset" x="2" y="2" width="${W - 4}" height="3" rx="1.5" fill="${palette.accent}"/>
+    <rect class="lk-bar anim-reset" x="16" y="1" width="${W - 32}" height="3" rx="1.5" fill="${palette.accent}"/>
     <g class="lk-body anim-reset">
       <rect x="20" y="20" width="48" height="48" rx="10" fill="${palette.surface}" stroke="${palette.border}" stroke-width="1"/>
       ${getIconSvg(link.icon, palette, mode, 26, 31, 31)}
@@ -1398,7 +1400,7 @@ async function renderFooterCard(palette) {
   const textForFont = '$ git push origin main Everything up-to-date 100%';
   const fontCss = await getSubsetFontCss(textForFont, [400, 700]);
 
-  const bars = 40;
+  const bars = 46;
   const barX = 38;
   const barY = 58;
   const sq = 16;
